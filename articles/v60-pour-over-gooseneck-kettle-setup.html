@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <title>V60 Pour-Over & Gooseneck Kettle Setup: Exact Bloom & Water Guide | CounterCrafted</title>
+    <meta name="description" content="Master clean, sweet filter coffee at home with a PID gooseneck kettle, ceramic or glass V60 dripper, and our interactive 1:16 pour-over bloom calculator.">
+    <meta name="keywords" content="v60 pour over setup, gooseneck kettle, pour over coffee station, hario v60, coffee bloom calculator">
+    <link rel="canonical" href="https://www.countercrafted.com/articles/v60-pour-over-gooseneck-kettle-setup.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="V60 Pour-Over & Gooseneck Kettle Setup: Exact Bloom & Water Guide">
+    <meta property="og:description" content="Master clean, sweet filter coffee at home with a PID gooseneck kettle, ceramic or glass V60 dripper, and our interactive 1:16 pour-over bloom calculator.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1200&q=80">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "V60 Pour-Over & Gooseneck Kettle Setup: Exact Bloom & Water Guide",
+  "description": "Master clean, sweet filter coffee at home with a PID gooseneck kettle, ceramic or glass V60 dripper, and our interactive 1:16 pour-over bloom calculator.",
+  "datePublished": "2026-12-10",
+  "author": {
+    "@type": "Organization",
+    "name": "CounterCrafted Editorial"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CounterCrafted"
+  }
+}</script>
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What water temperature should I use for V60 pour-over?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use 93°C–96°C (200°F–205°F) for light roasts and 88°C–91°C (190°F–196°F) for medium-dark roasts."
+      }
+    }
+  ]
+}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="nav-brand">
+                <span>CounterCrafted</span><span class="brand-dot">.</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html" class="">Home</a></li>
+                <li><a href="../blog.html" class="active">Guides</a></li>
+                <li><a href="../index.html#calculator">Brew Calculator</a></li>
+                <li><a href="../about.html" class="">About</a></li>
+                <li><a href="../contact.html" class="">Contact</a></li>
+                <li><div class="store-toggle" aria-label="Amazon Store Region"><button type="button" class="store-btn" data-store="us">US</button><button type="button" class="store-btn" data-store="in">IN</button></div></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="container" style="padding: 40px 24px 64px; max-width: 860px;">
+        <article class="article-body">
+            <span class="kicker">Pour-Over & Matcha &bull; 7 min read</span>
+            <h1 style="font-family:'Fraunces',Georgia,serif;font-size:clamp(28px,4vw,42px);line-height:1.14;margin:10px 0 16px;">V60 Pour-Over & Gooseneck Kettle Setup: Exact Bloom & Water Guide</h1>
+            <p style="font-size:17px;color:var(--text-2);margin-bottom:24px;">Master clean, sweet filter coffee at home with a PID gooseneck kettle, ceramic or glass V60 dripper, and our interactive 1:16 pour-over bloom calculator.</p>
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1200&q=80" alt="V60 Pour-Over & Gooseneck Kettle Setup: Exact Bloom & Water Guide" style="width:100%;height:360px;object-fit:cover;border-radius:10px;margin-bottom:28px;">
+
+            <h2>Quick Verdict</h2>
+            <div class="verdict-table-wrap">
+                <table class="verdict-table">
+                    <thead><tr><th>Tier</th><th>Recommended Setup (US &amp; India)</th><th>Why It Wins</th></tr></thead>
+                    <tbody><tr><td><span class="verdict-badge">Best Precision Kettle</span></td><td><strong>Matte Black Variable-Temp PID Gooseneck Kettle</strong></td><td>1°F/1°C hold mode for light vs. dark roasts</td></tr><tr><td><span class="verdict-badge">Best Dripper</span></td><td><strong>Hario V60 Ceramic / Glass 02 Dripper + Carafe</strong></td><td>Zero plastic contact with boiling water</td></tr><tr><td><span class="verdict-badge">Best Budget Kettle</span></td><td><strong>Stovetop Thermometer Gooseneck Kettle</strong></td><td>Works on gas & induction in US and India</td></tr></tbody>
+                </table>
+            </div>
+
+            <h2>1:16 Pour-Over Water & Bloom Calculator</h2>
+            
+            <div class="panel-calc" id="calcTool">
+                <div><label for="pCoffee">Coffee Grounds (g)</label><input type="number" id="pCoffee" value="15" min="10" max="60"></div>
+                <div><label for="pStrength">Ratio</label><select id="pStrength"><option value="15">1:15 (Bold)</option><option value="16" selected>1:16 (Balanced)</option><option value="17">1:17 (Light)</option></select></div>
+                <div class="panel-result"><span>Bloom + Total Water</span><strong id="pOut">Bloom 30g · Total 240g</strong></div>
+            </div>
+            <script>
+            (function(){
+                const c=document.getElementById('pCoffee'), s=document.getElementById('pStrength'), out=document.getElementById('pOut');
+                function upd(){
+                    const g=+c.value||15, r=+s.value||16;
+                    out.textContent='Bloom '+(g*2)+'g (45s) · Total '+(g*r)+'g';
+                }
+                [c,s].forEach(el=>el.addEventListener('input',upd));
+                upd();
+            })();
+            </script>
+
+            
+            <h2>Why Gooseneck Spouts Change Flavor</h2>
+            <p>A standard wide-mouth kettle dumps water too fast, churning up fines and creating bitter over-extracted pockets. A narrow gooseneck spout lets you pour a gentle vertical stream at 4–6g/sec for even extraction.</p>
+
+            <h2>Recommended Gear (US &amp; India Stores)</h2>
+            <div class="gear-grid">
+                <div class="gear-card">
+                    <span class="gear-tag">Gooseneck Kettle</span>
+                    <h4>Matte Black Electric Variable-Temp Gooseneck Kettle</h4>
+                    <p>PID temperature hold from 104°F to 212°F with built-in brew stopwatch.</p>
+                    <a href="https://link.amazon/B04WSc79s" data-us="https://link.amazon/B04WSc79s" data-in="https://link.amazon/B0bfCxkAO" target="_blank" rel="nofollow sponsored noopener" class="gear-btn">Check Price &rarr;</a>
+                </div>
+                <div class="gear-card">
+                    <span class="gear-tag">V60 Set</span>
+                    <h4>Ceramic V60 Size 02 Dripper & Glass Server Set</h4>
+                    <p>Thermal-retentive ceramic cone with spiral ribs for steady drawdown.</p>
+                    <a href="https://link.amazon/B00eWFSBS" data-us="https://link.amazon/B00eWFSBS" data-in="https://link.amazon/B05sekJjx" target="_blank" rel="nofollow sponsored noopener" class="gear-btn">Check Price &rarr;</a>
+                </div>
+                <div class="gear-card">
+                    <span class="gear-tag">Paper Filters</span>
+                    <h4>Oxygen-Bleached 02 Cone Paper Filters (100ct)</h4>
+                    <p>Clean, paper-free taste when rinsed with hot water before brewing.</p>
+                    <a href="https://link.amazon/B0fc7x2tv" data-us="https://link.amazon/B0fc7x2tv" data-in="https://link.amazon/B0e59OHO3" target="_blank" rel="nofollow sponsored noopener" class="gear-btn">Check Price &rarr;</a>
+                </div>
+            </div>
+
+            <h2>Frequently Asked Questions</h2>
+            <h3>What water temperature should I use for V60 pour-over?</h3><p>Use 93°C–96°C (200°F–205°F) for light roasts and 88°C–91°C (190°F–196°F) for medium-dark roasts.</p>
+        </article>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="nav-brand"><span>CounterCrafted</span><span class="brand-dot">.</span></a>
+                    <p>Practical home coffee bar blueprints, brew-ratio calculators, and compact kitchen appliance guides for US &amp; India homes.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Topics</h3>
+                    <a href="../blog.html">All Guides</a>
+                    <a href="small-apartment-coffee-bar-setup-guide.html">Coffee Bars</a>
+                    <a href="beginner-home-espresso-machine-setup-guide.html">Espresso &amp; Grinders</a>
+                    <a href="dual-basket-vs-compact-air-fryer-guide.html">Kitchen Appliances</a>
+                </div>
+                <div class="footer-links">
+                    <h3>Publication</h3>
+                    <a href="../about.html">About Us</a>
+                    <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>
+                    <a href="../privacy.html">Privacy Policy</a>
+                    <a href="../contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 CounterCrafted. All rights reserved.</span>
+                <span>As an Amazon Associate, we earn from qualifying purchases.</span>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>
