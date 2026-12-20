@@ -49,8 +49,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function applyStore(store) {
         const target = (store === 'in') ? 'in' : 'us';
+        const label = (target === 'in') ? 'Amazon.in' : 'Amazon.com';
         document.querySelectorAll('a[data-us][data-in]').forEach(a => {
             a.href = (target === 'in') ? a.dataset.in : a.dataset.us;
+        });
+        document.querySelectorAll('.store-label').forEach(el => {
+            el.textContent = label;
         });
         document.querySelectorAll('.store-btn').forEach(btn => {
             btn.classList.toggle('active', btn.dataset.store === target);
@@ -67,6 +71,16 @@ document.addEventListener('DOMContentLoaded', () => {
             applyStore(chosen);
         });
     });
+
+    // Mobile Sticky Bottom CTA bar visibility
+    const stickyCta = document.getElementById('mobileStickyCta');
+    if (stickyCta) {
+        const toggleSticky = () => {
+            stickyCta.classList.toggle('visible', window.scrollY > 220);
+        };
+        window.addEventListener('scroll', toggleSticky, { passive: true });
+        toggleSticky();
+    }
 
     // Subtle Scroll-Reveal Animation
     const revealEls = document.querySelectorAll('.article-card, .gear-card, .panel-calc, .verdict-table-wrap');

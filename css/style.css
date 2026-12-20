@@ -469,3 +469,242 @@ h1, h2, .nav-brand { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0
     .featured-split .lead-story, .featured-split #calculator { animation: none; }
     .reveal-init { opacity: 1; transform: none; transition: none; }
 }
+
+/* =====================================================
+   CRO & Mobile Conversion Upgrades
+   ===================================================== */
+
+/* Always-visible mobile US/IN store toggle beside hamburger */
+.nav-right-controls {
+    display: none;
+    align-items: center;
+    gap: 10px;
+}
+.desktop-store-item { display: list-item; }
+@media (max-width: 768px) {
+    .nav-right-controls { display: flex; }
+    .desktop-store-item { display: none; }
+}
+
+/* Compact hero image on mobile so Quick Shop Bar stays above the fold */
+.article-hero-img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 24px;
+    display: block;
+}
+@media (max-width: 640px) {
+    .article-hero-img {
+        height: 220px;
+        margin-bottom: 18px;
+    }
+}
+
+/* Above-the-Fold Quick Shop Bar */
+.quick-shop-bar {
+    background: #fff9f2;
+    border: 1px solid #e6cdb5;
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 18px 0 24px;
+    box-shadow: 0 4px 14px rgba(184, 86, 30, 0.06);
+}
+.quick-shop-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+.quick-shop-title {
+    font-size: 12.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--accent);
+}
+.quick-shop-region {
+    font-size: 12px;
+    color: var(--text-3);
+    font-weight: 500;
+}
+.quick-shop-region strong { color: #b8561e; font-weight: 700; }
+.quick-shop-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+}
+.quick-shop-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 6px;
+    background: #ffffff;
+    border: 1px solid #ebd9c6;
+    border-radius: 9px;
+    padding: 10px 12px;
+    text-decoration: none;
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.quick-shop-item:hover {
+    border-color: #b8561e;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(184, 86, 30, 0.12);
+}
+.quick-shop-tag {
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--brass);
+}
+.quick-shop-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-1);
+    line-height: 1.3;
+}
+.quick-shop-cta {
+    font-size: 12px;
+    font-weight: 700;
+    color: #b8561e;
+}
+
+/* Quick Verdict table compact CTA button */
+.verdict-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #c46d3b;
+    color: #ffffff !important;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+    text-decoration: none !important;
+    transition: background 0.18s ease, transform 0.18s ease;
+}
+.verdict-cta:hover {
+    background: #964112;
+    transform: translateY(-1px);
+}
+
+/* High-contrast primary affiliate CTA button */
+.gear-btn {
+    background: #b8561e;
+    box-shadow: 0 4px 12px rgba(184, 86, 30, 0.25);
+    font-weight: 700;
+}
+.gear-btn:hover {
+    background: #964112;
+    box-shadow: 0 6px 16px rgba(150, 65, 18, 0.3);
+}
+
+/* Store switcher notice & trust micro-row */
+.gear-store-note {
+    font-size: 13.5px;
+    color: var(--text-2);
+    background: #fff9f2;
+    border: 1px solid #e6cdb5;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 8px 0 18px;
+}
+.gear-store-note strong { color: #b8561e; }
+.gear-trust-row {
+    font-size: 11.5px;
+    color: var(--text-3);
+    font-weight: 500;
+    margin-top: 2px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+}
+
+/* Mobile Sticky Bottom CTA Bar */
+.mobile-sticky-cta {
+    display: none;
+}
+@media (max-width: 768px) {
+    .mobile-sticky-cta {
+        display: flex;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1050;
+        background: rgba(255, 255, 255, 0.97);
+        backdrop-filter: blur(10px);
+        border-top: 1px solid #e6cdb5;
+        padding: 10px 14px;
+        gap: 10px;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 -8px 24px rgba(45, 25, 12, 0.12);
+        transform: translateY(115%);
+        transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .mobile-sticky-cta.visible {
+        transform: translateY(0);
+    }
+    .sticky-cta-info {
+        min-width: 0;
+        flex: 1;
+    }
+    .sticky-cta-label {
+        display: block;
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--brass);
+    }
+    .sticky-cta-title {
+        display: block;
+        font-size: 12.5px;
+        font-weight: 700;
+        color: var(--text-1);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .sticky-cta-actions {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-shrink: 0;
+    }
+    .sticky-cta-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: #b8561e;
+        color: #ffffff !important;
+        font-size: 12px;
+        font-weight: 700;
+        padding: 9px 13px;
+        border-radius: 999px;
+        white-space: nowrap;
+        box-shadow: 0 4px 12px rgba(184, 86, 30, 0.25);
+        text-decoration: none !important;
+    }
+    .sticky-cta-all {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--bg-muted);
+        color: var(--text-1) !important;
+        font-size: 11.5px;
+        font-weight: 700;
+        padding: 9px 10px;
+        border-radius: 999px;
+        white-space: nowrap;
+        text-decoration: none !important;
+    }
+    footer.footer {
+        padding-bottom: 84px;
+    }
+}
